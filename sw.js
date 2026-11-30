@@ -1,5 +1,5 @@
 
-const CACHE_NAME = 'type-rahmot-v10.12';
+const CACHE_NAME = 'type-rahmot-v10.13';
 
 const ASSETS_TO_CACHE = [
   './',
